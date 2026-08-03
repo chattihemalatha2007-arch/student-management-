@@ -29,7 +29,8 @@ The **Student Management System** is a simple console-based application develope
 Student-Management-System/
 │── student_management.cpp
 └── README.md
-```
+|___sampled output
+``
 
 ## ▶️ How to Compile
 
